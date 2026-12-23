@@ -1,6 +1,6 @@
 # MySQL 内核月报 · 目录索引
 
-> 源自淘宝(阿里)数据库内核月报（mysql.taobao.org），2014–2024 共 564 篇。
+> 源自淘宝(阿里)数据库内核月报（mysql.taobao.org），2014–2026 共 614 篇。
 > 标题格式：（年/月）文章标题。
 
 | 年份 | 篇数 | 目录 |
@@ -16,7 +16,9 @@
 | 2022 | 38 | [2022/](./2022/) |
 | 2023 | 29 | [2023/](./2023/) |
 | 2024 | 14 | [2024/](./2024/) |
-| **合计** | **564** | |
+| 2025 | 33 | [2025/](./2025/) |
+| 2026 | 17 | [2026/](./2026/) |
+| **合计** | **614** | |
 
 ## 明细
 
@@ -616,3 +618,59 @@
 - [MySQL Index-Merge代价估算原理](./2024/（2024-09）MySQL_Index-Merge代价估算原理.md)
 - [MySQL 单表大数据量下的 B-tree 高度问题](./2024/（2024-09）MySQL_单表大数据量下的_B-tree_高度问题.md)
 - [MySQL · 功能特性 · 谓词下推增强](./2024/（2024-11）MySQL·功能特性·谓词下推增强.md)
+
+### 2025（33 篇）
+
+- [MySQL查询优化分析-PolarDB MySQL的查询加速与优化](./2025/（2025-01）MySQL查询优化分析-PolarDB_MySQL的查询加速与优化.md)
+- [PlarDB MySQL · 功能特性 · EXPLAIN DDL](./2025/（2025-01）PlarDB_MySQL·功能特性·EXPLAIN_DDL.md)
+- [PolarDB-MYSQL 性能优化之路Cache篇](./2025/（2025-01）PolarDB-MYSQL_性能优化之路Cache篇.md)
+- [PolarDB PostgreSQL OR 子句转 UNION ALL](./2025/（2025-01）PolarDB_PostgreSQL_OR_子句转_UNION_ALL.md)
+- [PolarDB PostgreSQL 基于代价的查询变换框架 (CBQT)](./2025/（2025-01）PolarDB_PostgreSQL_基于代价的查询变换框架_(CBQT).md)
+- [PolarDB PostgreSQL计划固定(Statement Outline)](./2025/（2025-01）PolarDB_PostgreSQL计划固定(Statement_Outline).md)
+- [PolarDB对ordering index代价计算的改进](./2025/（2025-01）PolarDB对ordering_index代价计算的改进.md)
+- [What's new in PolarDB8.4(二）完备的集合操作](./2025/（2025-01）What's_new_in_PolarDB8.4(二）完备的集合操作.md)
+- [PolarDB MySQL跨可用区强一致解决方案](./2025/（2025-02）PolarDB_MySQL跨可用区强一致解决方案.md)
+- [Range-Prefix Skip Scan介绍](./2025/（2025-02）Range-Prefix_Skip_Scan介绍.md)
+- [PolarDB 基于共享存储的 Binlog 一写多读](./2025/（2025-03）PolarDB_基于共享存储的_Binlog_一写多读.md)
+- [PostgreSQL · 一文搞懂PostgreSQL逻辑复制的全部原理](./2025/（2025-03）PostgreSQL·一文搞懂PostgreSQL逻辑复制的全部原理.md)
+- [再演进，更全面、更极致的 PolarIndex 2.0](./2025/（2025-03）再演进，更全面、更极致的_PolarIndex_2.0.md)
+- [庖丁解InnoDB之B+Tree](./2025/（2025-03）庖丁解InnoDB之B+Tree.md)
+- [窗口函数Frame优化思想](./2025/（2025-03）窗口函数Frame优化思想.md)
+- [PolarDB B-tree 并发控制技术演进](./2025/（2025-04）PolarDB_B-tree_并发控制技术演进.md)
+- [兼顾高性能 & 高可用：持续演进的 PolarDB-MySQL 存储优化技术](./2025/（2025-04）兼顾高性能_&_高可用：持续演进的_PolarDB-MySQL_存储优化技术.md)
+- [FTS 源码阅读](./2025/（2025-05）FTS_源码阅读.md)
+- [MySQL 无锁哈希表 LF_HASH](./2025/（2025-05）MySQL_无锁哈希表_LF_HASH.md)
+- [DuckLake初探](./2025/（2025-06）DuckLake初探.md)
+- [CloudJump II：云数据库在共享存储场景下的优化与实现（发表于SIGMOD 2025）](./2025/（2025-07）CloudJump_II：云数据库在共享存储场景下的优化与实现（发表于SIGMOD_2025）.md)
+- [InnoDB 二级索引 B+ 树的 Key 是什么？](./2025/（2025-07）InnoDB_二级索引_B+_树的_Key_是什么？.md)
+- [用了RDS MySQL，我的半同步复制终于不超时了！](./2025/（2025-07）用了RDS MySQL，我的半同步复制终于不超时了！.md)
+- [EMP 对 PolarDB 多场景性能优化实践](./2025/（2025-08）EMP_对_PolarDB_多场景性能优化实践.md)
+- [MySQL 8.0 SQL Iterator](./2025/（2025-09）MySQL_8.0_SQL_Iterator.md)
+- [PolarDB-PG 实时物化视图如何支持 outer join](./2025/（2025-09）PolarDB-PG 实时物化视图如何支持 outer join.md)
+- [浅析 DuckDB 的内存管理](./2025/（2025-09）浅析 DuckDB 的内存管理.md)
+- [RDS MySQL：DDL实时应用功能](./2025/（2025-10）RDS MySQL：DDL实时应用功能.md)
+- [庖丁解InnoDB之Lock](./2025/（2025-10）庖丁解InnoDB之Lock.md)
+- [PolarDB Mysql OR表达式转Union All](./2025/（2025-11）PolarDB_Mysql_OR表达式转Union_All.md)
+- [浅析Xtrabackup备份工具](./2025/（2025-11）浅析Xtrabackup备份工具.md)
+- [PolarDB Mysql · 新功能特性 · groupby/orderby消除](./2025/（2025-12）PolarDB_Mysql·新功能特性·groupby·orderby消除.md)
+- [PolarDB Mysql · 新功能特性 · join消除](./2025/（2025-12）PolarDB_Mysql·新功能特性·join消除.md)
+
+### 2026（17 篇）
+
+- [MySQL 遇见 DuckDB V2](./2026/（2026-02）MySQL 遇见 DuckDB V2.md)
+- [聊聊数据库跨地域](./2026/（2026-02）聊聊数据库跨地域.md)
+- [MySQL复制延迟终结者：AliSQL 高效AI诊断和四大内核级优化](./2026/（2026-03）MySQL复制延迟终结者：AliSQL_高效AI诊断和四大内核级优化.md)
+- [大事务实时应用](./2026/（2026-03）大事务实时应用.md)
+- [PolarDB-PG 如何用研发自测系统守护数据库内核稳定性](./2026/（2026-04）PolarDB-PG_如何用研发自测系统守护数据库内核稳定性.md)
+- [一站式智能检索：PolarDB AutoETL 实现自动数据流转](./2026/（2026-05）一站式智能检索：PolarDB_AutoETL_实现自动数据流转.md)
+- [MySQL/PostgreSQL Slot-based Buffer Manager Pin/buf_block_fix operator](./2026/（2026-07）MySQL·PostgreSQL_Slot-based_Buffer_Manager_Pin·buf_block_fix_operator.md)
+- [PostgreSQL Buffer Access 5 Rules](./2026/（2026-07）PostgreSQL_Buffer_Access_5_Rules.md)
+- [PostgreSQL HeapTable + Pin vs MySQL InnoDB IOT + Persist cursor](./2026/（2026-07）PostgreSQL_HeapTable_+_Pin_vs_MySQL_InnoDB_IOT_+_Persist_cursor.md)
+- [浅析 mysql binlog 提交流程](./2026/（2026-07）浅析 mysql binlog 提交流程.md)
+- [白话 MySQL Online DDL 3: INT 列转 BIGINT，从 Online 到 Instant](./2026/（2026-08）白话_MySQL_Online_DDL_3_INT_列转_BIGINT，从_Online_到_Instant.md)
+- [为什么我认为 MySQL 比 PostgreSQL 集成 DuckDB 更加的优雅?](./2026/（2026-09）为什么我认为_MySQL_比_PostgreSQL_集成_DuckDB_更加的优雅.md)
+- [当 MySQL 遇到 DuckDB](./2026/（2026-09）当_MySQL_遇到_DuckDB.md)
+- [从 Volcano 到 Morsel：DuckDB 并行执行器的设计原理](./2026/（2026-10）从_Volcano_到_Morsel：DuckDB_并行执行器的设计原理.md)
+- [树怎么变成一组流水线：DuckDB 的 Pipeline 切分](./2026/（2026-10）树怎么变成一组流水线：DuckDB_的_Pipeline_切分.md)
+- [DuckDB 向量化执行引擎：设计原理与内核实现](./2026/（2026-11）DuckDB_向量化执行引擎：设计原理与内核实现.md)
+- [TPC-H 百倍提速背后：拆解 PolarDB-PG 的 HTAP 能力体系](./2026/（2026-11）TPC-H_百倍提速背后：拆解_PolarDB-PG_的_HTAP_能力体系.md)
